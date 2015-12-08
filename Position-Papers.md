@@ -4,4 +4,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin in massa mi. Sed 
 
 ***
 
-**Gabriele Tondi** aka [@racingDeveloper](https://twitter.com/racingDeveloper) software craftsman from Italy (Milan). Working as Agile Software Developer in LastMinute.com. Co-coordinator of the eXtreme Programming User Groups Milan. Loves TDD and OOD.
+**Gabriele Tondi** aka [@racingDeveloper](https://twitter.com/racingDeveloper) software craftsman from Italy (Como). Working as Agile Software Developer in lastminute.com. Co-coordinator of the eXtreme Programming User Groups Milan. Loves TDD and OOD.
