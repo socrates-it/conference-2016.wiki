@@ -1,1 +1,1 @@
-![](http://socrates-it.github.io/img/SoCraTesWappen_2016.png)
+![SoCraTes 2016 Logo](http://socrates-it.github.io/img/SoCraTesWappen_2016.png)
