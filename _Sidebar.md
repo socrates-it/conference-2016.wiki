@@ -1,0 +1,1 @@
+![](http://socrates-it.github.io/img/SoCraTesWappen_2016.png)
