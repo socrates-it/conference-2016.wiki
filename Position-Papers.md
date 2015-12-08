@@ -3,3 +3,5 @@
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin in massa mi. Sed nulla tortor, consectetur vitae commodo ut, convallis quis quam. Aliquam efficitur lorem et nisi sodales, quis vestibulum urna faucibus. Praesent sed metus ex. Maecenas consequat, velit sed faucibus ullamcorper, eros est semper diam, a hendrerit velit orci nec nulla. Nunc ac arcu a turpis tristique accumsan. Sed justo mauris, mattis non euismod sed, vestibulum sit amet urna. Ut sit amet tellus eros.
 
 ***
+
+**Gabriele Tondi** aka [@racingDeveloper](https://twitter.com/racingDeveloper) software craftsman from Italy (Milan). Working as Agile Software Developer in LastMinute.com. Co-coordinator of the eXtreme Programming User Groups Milan. Loves TDD and OOD.
