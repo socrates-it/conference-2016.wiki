@@ -14,3 +14,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin in massa mi. Sed 
 
 **Davide Bellettini** aka [@SbiellONE](https://twitter.com/SbiellONE) developer working in [Onebip](http://corporate.onebip.com/) Agile team
 in Milan, Italy. Loves Kanban, TDD, Pair Programming and CQRS.
+
+***
+
+**Marzio Cancellieri** aka [@mkancio](https://twitter.com/mkancio) longtime Tester from Italy, working in Lastminute.com Group in Chiasso, Switzerland. Former Manual Tester in Telco and Banking. Agile polluted since met Microservices Architecture. Test-Coder wannabe. Interested in Continuous Integration/Delivery.
+
