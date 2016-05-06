@@ -12,5 +12,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin in massa mi. Sed 
 
 ***
 
-**Davide Bellettini** ([@SbiellONE](https://twitter.com/SbiellONE)) developer working in [Onebip](http://corporate.onebip.com/) Agile team
+**Davide Bellettini** aka [@SbiellONE](https://twitter.com/SbiellONE) developer working in [Onebip](http://corporate.onebip.com/) Agile team
 in Milan, Italy. Loves Kanban, TDD, Pair Programming and CQRS.
