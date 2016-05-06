@@ -5,3 +5,5 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin in massa mi. Sed 
 ***
 
 **Gabriele Tondi** aka [@racingDeveloper](https://twitter.com/racingDeveloper) software craftsman from Italy (Como). Working as Agile Software Developer in lastminute.com. Co-coordinator of the eXtreme Programming User Groups Milan. Loves TDD and OOD.
+
+**Daniele Megna** ([@DanieleMegna1](https://twitter.com/DanieleMegna1)) Agile Software Developer at XPeppers, in love with software development since 2009. Trying to become specialist in OO and TDD, enthusiast about Agile practices. Co-coordinator of the Open Source Saturday Milano meetup.
