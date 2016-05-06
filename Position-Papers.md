@@ -9,3 +9,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin in massa mi. Sed 
 ***
 
 **Daniele Megna** ([@DanieleMegna1](https://twitter.com/DanieleMegna1)) Agile Software Developer at XPeppers, in love with software development since 2009. Trying to become specialist in OO and TDD, enthusiast about Agile practices. Co-coordinator of the Open Source Saturday Milano meetup.
+
+***
+
+**Davide Bellettini** ([@SbiellONE](https://twitter.com/SbiellONE)) developer working in [Onebip](http://corporate.onebip.com/) Agile team
+in Milan, Italy. Loves Kanban, TDD, Pair Programming and CQRS.
