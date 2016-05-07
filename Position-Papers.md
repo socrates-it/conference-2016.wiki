@@ -22,3 +22,7 @@ in Milan, Italy. Loves Kanban, TDD, Pair Programming and CQRS.
 ***
 
 **Jacopo Nardiello** aka [@jnardiello](https://twitter.com/jnardiello) Programmer. I tame and teach machines. I mostly play around infrastructure. DevOps at [Spreaker](https://spreaker.com)
+
+***
+
+**Alessandro Colla** aka [@collaalessandro](https://twitter.com/collaalessandro) Developer and CTO at [Evoluzione Telematica](http://www.evoluzionetelematica.it). I am tech enthusiast, an Agile practitioner and a TDD and CQRS fanboy. I started programming more than 20 years ago and I am still searching for the "truth"
