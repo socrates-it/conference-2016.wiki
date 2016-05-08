@@ -30,3 +30,8 @@ in Milan, Italy. Loves Kanban, TDD, Pair Programming and CQRS.
 ***
 
 **Mauro Ferratello** aka [@ferratello](https://Twitter.com/ferratello) working as software developer @ lastminute.com. Agile passionate, TDD pratictioner and OOD wannabe. My favourite acronym: DRY.
+
+***
+
+**Massimo Iacolare** aka [@iacoware](https://twitter.com/iacoware) developer at [doubleloop.io](http://doubleloop.io) in Florence. Remote worker, climber and passionate about software development done right!
+On a journey to improve my TDD and design skills (there's an end, right?). Oh and I love frontend development too! Co-founder of CodersTUG
