@@ -26,3 +26,7 @@ in Milan, Italy. Loves Kanban, TDD, Pair Programming and CQRS.
 ***
 
 **Alessandro Colla** aka [@collaalessandro](https://twitter.com/collaalessandro) Developer and CTO at [Evoluzione Telematica](http://www.evoluzionetelematica.it). I am tech enthusiast, an Agile practitioner and a TDD and CQRS fanboy. I started programming more than 20 years ago and I am still searching for the "truth"
+
+***
+
+**Mauro Ferratello** aka [@ferratello](https://Twitter.com/ferratello) working as software developer @ lastminute.com. Agile passionate, TDD pratictioner and OOD wannabe. My favourite acronym: DRY.
