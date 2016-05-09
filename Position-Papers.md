@@ -41,3 +41,5 @@ On a journey to improve my TDD and design skills (there's an end, right?). Oh an
 **Ferdinando Santacroce** aka [@JesusWasRasta](https://twitter.com/jesuswasrasta). Code cruncher at [7pixel.it](http://www.7pixel.it). I like to make my customers happy, even producing working software (sometimes it happens).
 Hungry for better ways to build working stuff, no matter the tool or the language.  
 Proud volunteer of [Italian Agile Days(s)](http://www.agileday.it).
+
+**Tobi Stadelmaier** aka [@stadeltobi](https://twitter.com/stadeltobi). Product Owner at [Goodgame Studios](https://goodgamestudios.com). Obsessed with automation in general, and automated testing in particular. Don't repeat yourself, let a machine do that for you. Loves cooking (however, that affection is not always returned), running, cycling, and soccer. 
