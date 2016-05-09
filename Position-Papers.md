@@ -45,3 +45,7 @@ Proud volunteer of [Italian Agile Days(s)](http://www.agileday.it).
 ***
 
 **Tobi Stadelmaier** aka [@stadeltobi](https://twitter.com/stadeltobi). Product Owner at [Goodgame Studios](https://goodgamestudios.com). Obsessed with automation in general, and automated testing in particular. Don't repeat yourself, let a machine do that for you. Loves cooking (however, that affection is not always returned), running, cycling, and soccer. 
+
+***
+
+**Markus Deibel** aka [@msdeibel](https://twitter.com/msdeibel). IT consultant at [advenco](http://www.advenco.de). I integrate Manufacturing Execution System solutions from Siemens and Rockwell in my day job, with the help of JAVA, C# and the arcane G2. At night I try to get [OPC Mock](https://opcmock.wordpress.com/) into a working condition and even show it to people on [livecoding.tv](https://www.livecoding.tv/msdeibel/).
