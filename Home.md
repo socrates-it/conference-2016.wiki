@@ -2,5 +2,6 @@
 
 ## Index
 
+* [Arrivals](Arrivals)
 * [Position papers](position-papers)
 * [Session Incubation](Session-Incubation)
