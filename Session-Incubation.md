@@ -5,7 +5,7 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 ---
 
 
-### EXAMPLE 
+### Continuous Integration/Delivery - Our newborn story
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
 
