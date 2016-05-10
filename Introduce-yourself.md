@@ -49,3 +49,7 @@ Proud volunteer of [Italian Agile Days(s)](http://www.agileday.it).
 ***
 
 **Alastair Smith** aka [@alastairs](https://twitter.com/alastairs). Software developer at [Redgate Software](http://www.red-gate.com/) working on [ReadyRoll](http://www.red-gate.com/readyroll), a tool for managing SQL Server migration scripts from Visual Studio. I founded and run the Cambridge Software Craftsmanship Community in the UK. I wrote [a small library for creating Test Data Builders](http://github.com/alastairs/bobthebuilder), which I called [Bob](https://www.youtube.com/watch?v=n8YWZm_YKoo). I speak a very few words of Italian (mostly music-related ones!), but would love to learn a bit more of the language at SoCraTes IT!
+
+***
+
+**Matteo Baglini** aka [@matteobaglini](https://twitter.com/matteobaglini) Developer and Tecnical Coach at [doubleloop.io](http://doubleloop.io). Enthusiastic coder with a strong passion for my job and a costant desire to keep learning and teach new (hopely better) way of doing it. Co-founder of [CodersTUG](http://www.coderstug.org) and [LambdaCon](http://www.lambdacon.org/) co-organizer.
