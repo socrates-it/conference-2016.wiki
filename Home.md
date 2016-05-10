@@ -3,5 +3,5 @@
 ## Index
 
 * [Arrivals](Arrivals)
-* [Position papers](position-papers)
+* [Introduce yourself](Introduce-yourself)
 * [Session Incubation](Session-Incubation)
