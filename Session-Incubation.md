@@ -5,7 +5,7 @@ Got an idea or want to contribute to someone else's? Put it on this page, and pu
 ---
 
 
-### Continuous Integration/Delivery - Our newborn story
+### EXAMPLE
 
 *Hosted by [Your Name](https://twitter.com/yourname)*
 
@@ -16,7 +16,7 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 ---
 
-### EXAMPLE 
+### Continuous Integration/Delivery - Our newborn story
 
 *Hosted by [Marzio](https://twitter.com/mkancio)*
 
