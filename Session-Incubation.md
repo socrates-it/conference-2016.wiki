@@ -24,7 +24,17 @@ In this session I would like to show you what we are doing, as a Company, to wal
 
 **Interested:** 
 
+---
 
+### Streaming to livecoding.tv
+
+*Hosted by [Markus](https://twitter.com/msdeibel)*
+
+I'm streaming to livecoding.tv when I work on my pet projects. I'll give you a tour on how to set things up and also a quick look around the page.
+
+Maybe we can set up a twitch stream as alternative during the session as well.
+
+**Interested:** 
 
 ---
 
