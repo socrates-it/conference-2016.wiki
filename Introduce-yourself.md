@@ -53,3 +53,8 @@ Proud volunteer of [Italian Agile Days(s)](http://www.agileday.it).
 ***
 
 **Matteo Baglini** aka [@matteobaglini](https://twitter.com/matteobaglini) Developer and Tecnical Coach at [doubleloop.io](http://doubleloop.io). Enthusiastic coder with a strong passion for my job and a costant desire to keep learning and teach new (hopely better) way of doing it. Co-founder of [CodersTUG](http://www.coderstug.org) and [LambdaCon](http://www.lambdacon.org/) co-organizer.
+
+***
+
+**Julian Ghionoiu** aka [@julianghionoiu](https://twitter.com/julianghionoiu) Software consultant. I specialise in both development and operations. I organise the Evening Pairing Sessions in London. I am on a quest to identify what makes a good programmer great.
+
