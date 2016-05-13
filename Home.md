@@ -12,4 +12,7 @@ Sessions:
 * https://flic.kr/p/H1tw3e
 
 GitHub Links:
-* [Be Faster Kata](https://github.com/julianghionoiu/tdl-warmup)
+* [Be Faster Kata](https://github.com/julianghionoiu/tdl-
+
+Lightning talks links:
+* Physical two factor device - Yubikey
