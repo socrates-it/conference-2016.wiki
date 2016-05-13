@@ -10,3 +10,6 @@
 Sessions:
 * https://flic.kr/p/GYcqz5
 * https://flic.kr/p/H1tw3e
+
+GitHub Links:
+* [Be Faster Kata](https://github.com/julianghionoiu/tdl-warmup)
