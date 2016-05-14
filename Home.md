@@ -18,5 +18,6 @@ GitHub Links:
 
 [International Software Craftsmanship slack] (
 http://slack.softwarecraftsmanship.org) 
+
 Lightning talks links:
 * Physical two factor device - Yubikey
