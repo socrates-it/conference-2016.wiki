@@ -6,6 +6,7 @@
 * [Introduce yourself](Introduce-yourself)
 * [Session Incubation](Session-Incubation)
 * [Day 1 Agenda](Day1-Agenda)
+* [Day 2 Agenda](Day2-Agenda)
 
 Sessions:
 * https://flic.kr/p/GYcqz5
