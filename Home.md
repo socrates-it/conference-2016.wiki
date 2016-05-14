@@ -13,6 +13,7 @@ Sessions:
 
 GitHub Links:
 * [Be Faster Kata](https://github.com/julianghionoiu/tdl-
+* [What should I prepare for my next job application](Next-Job-Application)
 
 Lightning talks links:
 * Physical two factor device - Yubikey
