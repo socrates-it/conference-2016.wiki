@@ -13,7 +13,7 @@ Sessions:
 * https://flic.kr/p/H1tw3e
 
 GitHub Links:
-* [Be Faster Kata](https://github.com/julianghionoiu/tdl-
+* [Be Faster Kata](https://github.com/julianghionoiu/tdl-warmup)
 * [What should I prepare for my next job application](Next-Job-Application)
 * [TDD in legacy code](TDD-In-Legacy-Code)
 * [Object relationship kata](https://github.com/lucaminudel/Objects-relationships-Coding-Dojo)
