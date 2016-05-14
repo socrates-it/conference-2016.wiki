@@ -15,6 +15,7 @@ Sessions:
 GitHub Links:
 * [Be Faster Kata](https://github.com/julianghionoiu/tdl-
 * [What should I prepare for my next job application](Next-Job-Application)
+* [TDD in legacy code](TDD-In-Legacy-Code)
 
 [International Software Craftsmanship slack] (
 http://slack.softwarecraftsmanship.org) 
