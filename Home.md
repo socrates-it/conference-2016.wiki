@@ -9,6 +9,7 @@
 * [Day 2 Agenda](Day2-Agenda)
 
 Sessions:
+* [Next Job Application](Next Job Application)
 * [TDD in legacy code](TDD in legacy code)
 
 GitHub Links:
