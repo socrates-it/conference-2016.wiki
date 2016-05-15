@@ -9,8 +9,7 @@
 * [Day 2 Agenda](Day2-Agenda)
 
 Sessions:
-* https://flic.kr/p/GYcqz5
-* https://flic.kr/p/H1tw3e
+* [TDD in legacy code](TDD in legacy code)
 
 GitHub Links:
 * [Be Faster Kata](https://github.com/julianghionoiu/tdl-warmup)
