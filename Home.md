@@ -4,11 +4,12 @@
 
 * [Arrivals](Arrivals)
 * [Introduce yourself](Introduce-yourself)
+* [International Software Craftsmanship slack](http://slack.softwarecraftsmanship.org)
 * [Session Incubation](Session-Incubation)
-* [Day 1 Agenda](Day1-Agenda)
-* [Day 2 Agenda](Day2-Agenda)
 
 Sessions:
+* [Day 1 Agenda](Day1-Agenda)
+* [Day 2 Agenda](Day2-Agenda)
 * [Next Job Application](Next Job Application)
 * [TDD in legacy code](TDD in legacy code)
 
@@ -18,9 +19,6 @@ GitHub Links:
 * [TDD in legacy code](TDD-In-Legacy-Code)
 * [Object relationship kata](https://github.com/lucaminudel/Objects-relationships-Coding-Dojo)
 * [Refactoring exercise in Java](https://github.com/f-lombardo/AmazingRefactoring)
-
-[International Software Craftsmanship slack] (
-http://slack.softwarecraftsmanship.org) 
 
 Lightning talks links:
 * Physical two factor device - Yubikey
