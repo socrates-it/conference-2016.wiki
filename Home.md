@@ -12,11 +12,11 @@ Sessions:
 * [Day 2 Agenda](Day2-Agenda)
 * [Next Job Application](Next Job Application)
 * [TDD in legacy code](TDD in legacy code)
+* [What should I prepare for my next job application](Next-Job-Application)
+* [Shoot Down My Code](Shoot-Down-My-Code)
 
 GitHub Links:
 * [Be Faster Kata](https://github.com/julianghionoiu/tdl-warmup)
-* [What should I prepare for my next job application](Next-Job-Application)
-* [TDD in legacy code](TDD-In-Legacy-Code)
 * [Object relationship kata](https://github.com/lucaminudel/Objects-relationships-Coding-Dojo)
 * [Refactoring exercise in Java](https://github.com/f-lombardo/AmazingRefactoring)
 
